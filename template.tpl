@@ -197,6 +197,14 @@ ___TEMPLATE_PARAMETERS___
         "displayValue": "Bulgarian"
       },
       {
+        "value": "he",
+        "displayValue": "Hebrew"
+      },
+      {
+        "value": "uk",
+        "displayValue": "Ukrainian"
+      },
+      {
         "value": "cy",
         "displayValue": "Welsh"
       },
@@ -211,6 +219,14 @@ ___TEMPLATE_PARAMETERS___
       {
         "value": "tr",
         "displayValue": "Turkish"
+      },
+      {
+        "value": "zh_tw",
+        "displayValue": "Traditional Chinese (zh-TW)"
+      },
+      {
+        "value": "oc",
+        "displayValue": "Occitan"
       }
     ],
     "defaultValue": "en",
