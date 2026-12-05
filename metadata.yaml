@@ -1,8 +1,8 @@
 homepage: "https://www.termsfeed.com"
 documentation: "https://www.termsfeed.com/cookie-consent"
 versions:
-  - sha: 564ca177c285426748d1cfba6964f78c30e40cb1
-    changeNotes: Updated with missing translations (Ukrainian, Hebrew, Traditional Chinese, Occitan)
+  - sha: 76ad138233e9c69e58dbf70376e41cf5400a4607
+    changeNotes: Updated with missing translations (Ukrainian, Hebrew, Traditional Chinese, Occitan) and support for the functionality_storage, personalization_storage and security_storage consent signals
   - sha: 815ce0140175921bde1380004e73b49effb06521
     changeNotes: Updated with new translations
   - sha: ae1896b315c749758ea4e82f1f07b7cba3076da4
